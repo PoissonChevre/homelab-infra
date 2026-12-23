@@ -15,3 +15,12 @@ kubeconfig
 *.tfplan
 
 *.log
+talosconfig
+kubeconfig
+secrets.yaml
+controlplane.yaml
+worker.yaml
+*.db
+*.tfstate*
+*.tfvars
+.terraform/
